@@ -3,5 +3,12 @@
   "tagline": "A book, a diary, and the stories in between.",
   "background": "/images/Screenshot 2026-11-30 164205.png",
   "bookTitle": "My Book",
-  "bookDescription": "Write a short introduction to your book here."
+  "bookDescription": "Write a short introduction to your book here.",
+  "posts": [
+    {
+      "title": "Interest",
+      "date": "2026-11-30",
+      "body": "Nothing Special"
+    }
+  ]
 }
